@@ -1,0 +1,213 @@
+.signup-page {
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.signup-hero {
+  padding: 120px 0 60px;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+}
+
+.signup-content {
+  padding: 60px 0 120px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  margin-bottom: 60px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.plan-card {
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 40px 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0ea5e9, #06b6d4);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.plan-card:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 48px rgba(14, 165, 233, 0.15);
+}
+
+.plan-card.selected {
+  border-color: #0ea5e9;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+.plan-card.selected::before {
+  opacity: 1;
+}
+
+.plan-card.recommended {
+  border-color: #0ea5e9;
+}
+
+.recommended-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.plan-header {
+  margin-bottom: 32px;
+}
+
+.plan-header h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 16px;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.price-amount {
+  font-size: 48px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.price-period {
+  font-size: 18px;
+  color: #888888;
+}
+
+.plan-features {
+  list-style: none;
+  margin: 0 0 32px 0;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  color: #4a5568;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.plan-features li svg {
+  color: #0ea5e9;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.plan-select-btn {
+  width: 100%;
+  padding: 16px;
+  background: #f9fafb;
+  color: #1a202c;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plan-select-btn:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.plan-select-btn.selected {
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  border-color: #0ea5e9;
+  color: white;
+}
+
+.signup-actions {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.btn-large {
+  padding: 18px 48px;
+  font-size: 18px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.signup-note {
+  color: #888888;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .signup-hero {
+    padding: 100px 0 40px;
+  }
+
+  .signup-content {
+    padding: 40px 0 80px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .plan-card {
+    padding: 32px 24px;
+  }
+
+  .plan-header h3 {
+    font-size: 24px;
+  }
+
+  .price-amount {
+    font-size: 40px;
+  }
+
+  .recommended-badge {
+    top: 16px;
+    right: 16px;
+  }
+}

@@ -1,0 +1,15 @@
+.contact-page {
+  padding-top: 80px;
+}
+
+.contact-hero {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+  padding: 80px 20px 40px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 60px 20px 30px;
+  }
+}
